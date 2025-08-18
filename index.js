@@ -1,4 +1,4 @@
-__path = process.cwd()
+const __path = process.cwd();
 require("./settings");
 var express = require('express'),
     cors = require('cors'),
@@ -11,7 +11,6 @@ var express = require('express'),
     cookieParser = require('cookie-parser'),
     MemoryStore = require('memorystore')(session),
     secure = require('ssl-express-www'),
-    cors = require ("cors"),
     schedule = require('node-schedule');
     
 const PORT = process.env.PORT || 8080 || 5000 || 3000
